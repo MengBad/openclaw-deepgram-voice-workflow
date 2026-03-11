@@ -1,0 +1,9 @@
+*.skill
+*.json
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.txt
+/tmp/
+.DS_Store
