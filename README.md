@@ -15,6 +15,7 @@ A public OpenClaw-compatible skill for Deepgram-based voice workflows.
 - `scripts/deepgram-tts.sh`
 - `scripts/deepgram-voice-pipeline.sh`
 - `references/`
+- `RELEASE-NOTES.md`
 
 ## Requirements
 
@@ -35,7 +36,7 @@ Transcribe audio:
 Generate MP3 from text:
 
 ```bash
-./scripts/deepgram-tts.sh "Hello from Deepgram"
+./scripts/deepgram-tts.sh "这是一段测试语音。"
 ```
 
 Run the full workflow:
@@ -55,5 +56,6 @@ Recommended flow:
 ## Notes
 
 - The STT script defaults to `model=nova-2` and `language=zh`.
-- The TTS script defaults to `model=aura-2-luna-en`.
+- The TTS script defaults to `model=aura-2-luna-en`; override the model when a different voice or language is preferred.
 - For non-OGG audio, pass an explicit content type to the STT script.
+- See `RELEASE-NOTES.md` for the ClawHub publish gotcha discovered during the first public release.

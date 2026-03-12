@@ -102,7 +102,7 @@ Prefer this skill for:
 
 - Defaults are tuned for lightweight practical use, not maximal configurability.
 - `deepgram-transcribe.sh` defaults to `model=nova-2` and `language=zh`.
-- `deepgram-tts.sh` defaults to `model=aura-2-luna-en`; override the model when a different voice is preferred.
+- `deepgram-tts.sh` defaults to `model=aura-2-luna-en`; override the model when a different voice or language is preferred.
 - Inspect the raw JSON transcript response when debugging recognition quality or API errors.
 
 ## References
